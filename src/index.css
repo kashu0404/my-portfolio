@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DotGothic16&display=swap');
+
+:root {
+  --bg: #f7e9a0;
+  --card-bg: #fcf4d6;
+  --border: #edd98f;
+  --border-strong: #e2c36c;
+  --text: #000000;
+  --text-bright: #000000;
+  --text-body: #000000;
+  --text-dim: #000000;
+  --text-faint: #000000;
+  --accent-blue: #e1568f;
+  --accent-blue-hover: #eb7ea8;
+  --accent-blue-text: #000000;
+  --accent-green: #2b3b66;
+  --badge-bg: #f6c7db;
+  --badge-border: #eca2c1;
+  --badge-icon: #1e2a4a;
+
+  --chip-blue-bg: #cfe1f2;
+  --chip-blue-text: #1b3a5e;
+  --chip-green-bg: #d7edd3;
+  --chip-green-text: #2e5d34;
+  --chip-gray-bg: #e4cb93;
+  --chip-gray-text: #4a3b18;
+  --chip-brown-bg: #f3d7be;
+  --chip-brown-text: #7a4720;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Space Mono', monospace;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-blue-hover);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* PIXEL HEADERS — retro 8-bit display font for the big headings */
+.font-pixel {
+  font-family: 'DotGothic16', 'Space Mono', monospace;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+}
