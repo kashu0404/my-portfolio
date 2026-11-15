@@ -1,26 +1,33 @@
-import { Routes, Route } from "react-router-dom";
-import "./theme.css";
+import { useEffect } from "react";
+import { Routes, Route, useLocation } from "react-router-dom";
 
-import ScrollProgress from "./components/ScrollProgress";
-import XPBar from "./components/XPBar";
 import Home from "./pages/Home";
-import Work from "./pages/Work";
-import Projects from "./pages/Projects";
 import About from "./pages/About";
+import Experience from "./pages/Experience";
+import Projects from "./pages/Projects";
+import OnTheSide from "./pages/OnTheSide";
 
-function App() {
+// Start every page at the top when you switch books.
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
+
+export default function App() {
   return (
     <>
-      <ScrollProgress />
-      <XPBar />
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/work" element={<Work />} />
-        <Route path="/projects" element={<Projects />} />
         <Route path="/about" element={<About />} />
+        <Route path="/experience" element={<Experience />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/on-the-side" element={<OnTheSide />} />
+        <Route path="*" element={<Home />} />
       </Routes>
     </>
   );
 }
-
-export default App;
