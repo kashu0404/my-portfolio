@@ -123,7 +123,7 @@ img { display: block; }
 .quote-card { position: relative; margin: 0; width: 100%; max-width: 320px; padding: 36px 30px 28px; border-radius: 14px; background: #1A1E30; border: 1px solid #2E3248; display: flex; flex-direction: column; gap: 16px; }
 .quote-card__ribbon { position: absolute; top: -10px; right: 28px; width: 22px; height: 56px; background: var(--amber); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); }
 .quote-card__mark { font-family: var(--serif-head); font-size: 72px; line-height: .6; color: var(--amber); }
-.quote-card blockquote { margin: 0; font-family: var(--serif-head); font-style: italic; font-size: var(--fs-lg); line-height: 1.45; color: #F4EFE6; }
+.quote-card blockquote { margin: 0; font-family: var(--serif-body); font-style: italic; font-size: var(--fs-lg); line-height: 1.45; color: #F4EFE6; }
 .quote-card figcaption { font-size: var(--fs-sm); color: #A9A7B8; }
 
 .library-card { width: 100%; max-width: 300px; background: #EFE6D2; color: #2A2118; border-radius: 12px; padding: 18px 22px; display: flex; flex-direction: column; gap: 10px; }
@@ -136,7 +136,12 @@ img { display: block; }
 
 /* ---------- about ---------- */
 .ruled { background-color: var(--card); }
-.about-card { border: 1px solid var(--line); border-radius: 16px; padding: 40px 44px; display: flex; flex-direction: column; gap: 20px; }
+.about-top { display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch; }
+.about-card { flex: 999 1 520px; min-width: 0; border: 1px solid var(--line); border-radius: 16px; padding: 40px 44px; display: flex; flex-direction: column; gap: 20px; }
+.about-side { flex: 1 1 280px; max-width: 340px; display: flex; flex-direction: column; gap: 20px; }
+.about-side .quote-card, .about-side .library-card { max-width: none; }
+.about-side .quote-card { flex: 1; padding: 30px 26px 24px; gap: 12px; }
+.about-side .quote-card blockquote { font-size: var(--fs-body); }
 .about-card__text { margin: 0; font-size: var(--fs-lg); line-height: 1.75; max-width: 900px; }
 .mini-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 32px 28px; }
 
@@ -182,7 +187,7 @@ img { display: block; }
 /* puzzle: a newspaper corner */
 .newsprint { flex: 1 1 300px; max-width: 380px; background: #F3EFE6; color: #1B1B1B; border-radius: 2px; padding: 18px 20px; display: flex; align-items: center; gap: 20px; border-top: 4px double #1B1B1B; box-shadow: 0 12px 24px rgba(0,0,0,.35); transform: rotate(.8deg); }
 .sudoku { flex: 0 0 152px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-right: 2px solid #1B1B1B; border-bottom: 2px solid #1B1B1B; }
-.sudoku__cell { height: 38px; display: flex; align-items: center; justify-content: center; font-family: var(--serif-head); font-size: var(--fs-body); border: none; border-top: 1px solid #B9B2A3; border-left: 1px solid #B9B2A3; background: #F3EFE6; color: #2F5D8A; cursor: pointer; padding: 0; width: 100%; }
+.sudoku__cell { height: 38px; display: flex; align-items: center; justify-content: center; font-family: var(--serif-body); font-weight: 700; font-size: var(--fs-body); border: none; border-top: 1px solid #B9B2A3; border-left: 1px solid #B9B2A3; background: #F3EFE6; color: #2F5D8A; cursor: pointer; padding: 0; width: 100%; }
 .sudoku__cell.t { border-top: 2px solid #1B1B1B; }
 .sudoku__cell.l { border-left: 2px solid #1B1B1B; }
 .sudoku__cell.given { background: #E3DDD0; color: #1B1B1B; font-weight: 700; cursor: default; }
@@ -266,6 +271,18 @@ img { display: block; }
 @keyframes dropin { 0% { opacity: 0; transform: translateY(-140px); } 55% { opacity: 1; transform: translateY(8px); } 75% { transform: translateY(-4px); } 100% { transform: translateY(0); } }
 
 .dropin { animation: dropin .9s cubic-bezier(.2,.8,.3,1) backwards; }
+
+/* gentle floating: planets on Experience (the one you're on stays still) and the book pile on About Me */
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+@keyframes bookfloat { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-6px) rotate(-.6deg); } }
+.float { animation: floaty 4.2s ease-in-out infinite; }
+.d1 { animation-duration: 4.8s; animation-delay: -1.2s; }
+.d2 { animation-duration: 3.9s; animation-delay: -2.4s; }
+.d3 { animation-duration: 5.3s; animation-delay: -.6s; }
+.still { animation: none; }
+.pile__book { animation: bookfloat 4.6s ease-in-out infinite; }
+.pile__book--1 { animation-duration: 5.2s; animation-delay: -1.7s; }
+.pile__book--2 { animation-duration: 4.1s; animation-delay: -3s; }
 
 
 

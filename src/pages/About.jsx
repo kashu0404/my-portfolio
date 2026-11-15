@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Stars from "../components/Stars";
 import SiteNav from "../components/SiteNav";
-import { about } from "../data/content";
+import { about, quote, contact } from "../data/content";
 
 const SOLUTION = [1, 2, 3, 4, 3, 4, 1, 2, 2, 1, 4, 3, 4, 3, 2, 1];
 const GIVEN = [1, 0, 0, 4, 0, 4, 1, 0, 2, 0, 0, 3, 0, 3, 2, 0];
@@ -55,13 +55,36 @@ export default function About() {
         <SiteNav />
 
         <section className="book-intro">
-          <h1>About Me</h1>
+          <h1>hi! i&apos;m kashmala!</h1>
           <p className="lede">{about.school}</p>
         </section>
 
-        <div className="ruled about-card">
-          <p className="kicker">in my own words</p>
-          <p className="about-card__text">{about.paragraph}</p>
+        <div className="about-top">
+          <div className="ruled about-card">
+            <p className="kicker">in my own words</p>
+            <p className="about-card__text">{about.paragraph}</p>
+          </div>
+
+          <div className="about-side">
+            <figure className="quote-card">
+              <span className="quote-card__ribbon" aria-hidden="true" />
+              <span className="quote-card__mark" aria-hidden="true">&#8220;</span>
+              <blockquote>{quote.text}</blockquote>
+              <figcaption>
+                {quote.author}, <cite>{quote.work}</cite>
+              </figcaption>
+            </figure>
+
+            <div className="library-card">
+              <div className="library-card__name">say hi</div>
+              <div className="library-card__links">
+                <a href={`mailto:${contact.email}`}>email</a>
+                <a href={contact.linkedin} target="_blank" rel="noopener noreferrer">linkedin</a>
+                <a href={contact.github} target="_blank" rel="noopener noreferrer">github</a>
+                <a href={contact.resume} target="_blank" rel="noopener noreferrer">resume</a>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div className="mini-row">

@@ -39,11 +39,11 @@ export default function Experience() {
         <div className="orbit">
           <div className="orbit__line" aria-hidden="true" />
           <div className="orbit__planets">
-            {planets.map((p) => {
+            {planets.map((p, i) => {
               const on = p.id === picked;
               const s = p.size;
               return (
-                <div key={p.id} className="planet-wrap">
+                <div key={p.id} className={`planet-wrap ${on ? "still" : `float d${i % 4}`}`}>
                   <div className="planet-box" style={{ width: s, height: s }}>
                     <button
                       type="button"

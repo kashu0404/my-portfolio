@@ -23,6 +23,7 @@ export default function SiteNav() {
           <NavLink
             key={b.path}
             to={b.path}
+            end={b.path === "/"}
             className="site-nav__link"
             style={({ isActive }) =>
               isActive
