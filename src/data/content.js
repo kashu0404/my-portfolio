@@ -73,7 +73,7 @@ export const planets = [
     size: 120,
     color: "#7FD6FF",
     status: "since May 2026",
-    text: "As a Data Analyst Intern, I built a Data Contracts CLI that checks data quality against a governance standard, now being adopted across the OPS. Since September 2026, I joined the Data Products team and my work revolves around modernizing the backend and data pipelines with Databricks, dbt (data build tool) and SQL. I refactored an 800+ lines SQL query into 12 scalable dbt models.",
+    text: "As a Data Analyst Intern, I turned data governance standards into ODCS data contracts and wrote Python integrations so teams could run data quality checks in their own code, now being adopted across the OPS. Since September 2026, I joined the Data Products team and my work revolves around modernizing the backend and data pipelines with Databricks, dbt (data build tool) and SQL. I refactored an 800+ lines SQL query into 12 scalable dbt models.",
   },
   {
     id: "next",

@@ -1,5 +1,5 @@
 import { Link, NavLink } from "react-router-dom";
-import { books } from "../data/content";
+import { books, contact } from "../data/content";
 
 export function BookIcon({ size = 24 }) {
   return (
@@ -39,6 +39,9 @@ export default function SiteNav() {
             {b.title}
           </NavLink>
         ))}
+        <a className="site-nav__resume" href={contact.resume} target="_blank" rel="noopener noreferrer">
+          Resume <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </nav>
   );
