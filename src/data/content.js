@@ -73,7 +73,7 @@ export const planets = [
     size: 120,
     color: "#7FD6FF",
     status: "since May 2026",
-    text: "As a Data Analyst Intern, I turned data governance standards into ODCS data contracts and wrote Python integrations so teams could run data quality checks in their own code, now being adopted across the OPS. Since September 2026, I joined the Data Products team and my work revolves around modernizing the backend and data pipelines with Databricks, dbt (data build tool) and SQL. I refactored an 800+ lines SQL query into 12 scalable dbt models.",
+    text: "As a Data Analyst Intern, I turned data governance standards into ODCS data contracts and wrote Python integrations so teams could run data quality checks in their own code, now being adopted across the OPS. Since September 2026, I joined the Data Products team and my work revolves around modernizing the backend and data pipelines with Databricks, dbt (data build tool) and SQL. I refactored an 800+ lines SQL query into 12 scalable dbt models. This helped improve performance, scalability and maintainability.",
   },
   {
     id: "research",
@@ -83,7 +83,7 @@ export const planets = [
     size: 90,
     color: "#B9A2FF",
     status: "since Sep 2026",
-    text: "Conducting undergraduate thesis research at the VRiend Lab, exploring where space education meets virtual reality.",
+    text: "I'm doing my undergraduate thesis research at the VRiend Lab. I'm first author of an IEEE KELVAR position paper on multi-platform VR for inclusive learning and space career outreach. I reviewed the research on VR learning and inclusion to find gaps, then used them to design a new three-hub VR prototype featuring Canadian women in space.",
   },
   {
     id: "next",
