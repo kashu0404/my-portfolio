@@ -79,11 +79,11 @@ export const planets = [
     id: "research",
     log: "04",
     label: "TMU Research",
-    name: "Student Researcher, TMU",
+    name: "Undergraduate Researcher, TMU",
     size: 90,
     color: "#B9A2FF",
     status: "since Sep 2026",
-    text: "I'm doing my undergraduate thesis research at the VRiend Lab. I'm first author of an IEEE KELVAR position paper on multi-platform VR for inclusive learning and space career outreach. I reviewed the research on VR learning and inclusion to find gaps, then used them to design a new three-hub VR prototype featuring Canadian women in space.",
+    text: "I'm doing my undergraduate thesis research at the VRiend Lab. I'm first author of an IEEE KELVAR position paper on multi-platform VR for inclusive learning and space career outreach. I reviewed the research on VR learning and inclusion to find gaps, and now I am using them to design a new three-hub VR prototype featuring Canadian women in space.",
   },
   {
     id: "next",
@@ -98,18 +98,6 @@ export const planets = [
 ];
 
 export const projects = [
-  {
-    id: "research",
-    title: "undergraduate research",
-    tags: ["astronomy", "VR learning", "inclusion", "accessibility"],
-    text: "my undergraduate thesis, in progress as a Student Researcher at TMU.",
-    more: "I’m working on my undergraduate thesis as a Student Researcher at TMU. More coming soon.",
-    img: "/images/thesis-earth.jpg",
-    imgBg: "#05060F",
-    fit: "cover",
-    alt: "Earth and clouds seen from a spacecraft in orbit",
-    comingSoon: true,
-  },
   {
     id: "neutral",
     title: "neutral ground",
