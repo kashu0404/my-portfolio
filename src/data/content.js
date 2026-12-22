@@ -76,8 +76,18 @@ export const planets = [
     text: "As a Data Analyst Intern, I turned data governance standards into ODCS data contracts and wrote Python integrations so teams could run data quality checks in their own code, now being adopted across the OPS. Since September 2026, I joined the Data Products team and my work revolves around modernizing the backend and data pipelines with Databricks, dbt (data build tool) and SQL. I refactored an 800+ lines SQL query into 12 scalable dbt models.",
   },
   {
-    id: "next",
+    id: "research",
     log: "04",
+    label: "TMU Research",
+    name: "Student Researcher, TMU",
+    size: 90,
+    color: "#B9A2FF",
+    status: "since Sep 2026",
+    text: "Conducting undergraduate thesis research at the VRiend Lab, exploring where space education meets virtual reality.",
+  },
+  {
+    id: "next",
+    log: "05",
     label: "Next Stop",
     name: "Next Stop",
     size: 72,
@@ -154,7 +164,6 @@ export const projects = [
 
 // Sticky notes on the On the Side page, in order.
 export const sideNotes = [
-  { bg: "#FDE68A", date: "since Sep 2026", dateColor: "#5C4A1A", pin: "#C0392B", rot: -2, title: "Student Researcher, TMU", text: "Conducting undergraduate thesis research at the VRiend Lab, exploring where space education meets virtual reality." },
   { bg: "#BBF7D0", date: "since Aug 2026", dateColor: "#1F5134", pin: "#1F1A12", rot: 1.5, title: "Co-op Peer Advisor, TMU", text: "Mentoring 24 CS students through co-op with 1:1 advising and small workshops on resumes, cover letters, LinkedIn and career readiness." },
   { bg: "#BFDBFE", date: "2026 to 2027", dateColor: "#1E3F60", pin: "#2F5D8A", rot: -1, title: "Notion Campus Leader", text: "Representing Notion on campus through content, events and community building." },
   { bg: "#FBCFE8", date: "since May 2026", dateColor: "#6B1F45", pin: "#3F6B52", rot: 2, title: "Content Fellow, Pillars Network", text: "Filming event recaps and interviews at Pillars events for LinkedIn and Instagram." },
