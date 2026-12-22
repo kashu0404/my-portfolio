@@ -1,16 +1,32 @@
-# React + Vite
+# Kashmala's Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio, built like a little library in space. Live at **[kashmalafareed.dev](https://kashmalafareed.dev)**.
 
-Currently, two official plugins are available:
+![Kashmala's Library preview](public/og-image.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's inside
 
-## React Compiler
+- **About Me:** a bit about me, a quote I love, what I'm reading, book recs and a sudoku
+- **Experience:** floating planets you can visit, one for each role
+- **Projects:** project cards that open into full write-ups
+- **On the Side:** sticky notes for everything I do outside of work and school
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built with
 
-## Expanding the ESLint configuration
+- React 19 + Vite
+- React Router
+- Plain CSS with pixel-art touches (Pixelify Sans and Alegreya fonts)
+- Hosted on Cloudflare Pages, deployed on every push to `main`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Editing content
+
+All the text lives in `src/data/content.js` (planets, projects, sticky notes, books and contact links). Images, the resume PDF and the favicon are in `public/`.
