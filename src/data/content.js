@@ -99,6 +99,18 @@ export const planets = [
 
 export const projects = [
   {
+    id: "rowtrace",
+    title: "rowtrace",
+    tags: ["python", "sqlglot", "duckdb", "react"],
+    text: "see how a table gets made: turns a folder of SQL files into flow charts of every step.",
+    more: "Rowtrace reads a folder of SQL files and draws each one as a flow chart: the tables it starts from, every filter, join and grouping, and what each step does to the rows. It links files together so you can follow a table back to where its data starts, and it can run your SQL on sample data with DuckDB to show real row counts after each step. It draws all 121 TPC-H and TPC-DS benchmark queries in full. Built with Python, SQLGlot, DuckDB and FastAPI, with a React and TypeScript front end. It runs on your computer, so your code stays there.",
+    img: "/images/rowtrace.png",
+    imgBg: "#0E1A38",
+    fit: "contain",
+    alt: "Rowtrace showing the steps that make a revenue table, with the number of rows after each filter, join and grouping",
+    github: "https://github.com/kashu0404/Rowtrace",
+  },
+  {
     id: "neutral",
     title: "neutral ground",
     tags: ["react", "typescript", "flask"],
