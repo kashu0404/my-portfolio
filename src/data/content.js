@@ -99,6 +99,19 @@ export const planets = [
 
 export const projects = [
   {
+    id: "tailcopy",
+    title: "tailcopy",
+    tags: ["java", "kafka", "debezium", "duckdb"],
+    text: "copies changes from a Postgres database to a DuckDB analytics copy as they happen.",
+    more: "Tailcopy keeps an analytics copy in sync with a live Postgres database. Debezium follows Postgres's change log and sends every insert, update and delete through Kafka, and Tailcopy, written in Java, applies each one to DuckDB and only then saves its place. A crash test makes 3,000 random changes, kills Tailcopy three times while it copies, then checks every row still matches. Built with Java, Kafka, Debezium, DuckDB and Docker. I'm on milestone 3 of 5.",
+    img: "/images/tailcopy.png",
+    imgBg: "#0E1A38",
+    fit: "contain",
+    alt: "Tailcopy's pipeline: Postgres to Debezium to Kafka to Tailcopy to DuckDB",
+    github: "https://github.com/kashu0404/Tailcopy",
+    comingSoon: true,
+  },
+  {
     id: "rowtrace",
     title: "rowtrace",
     tags: ["python", "sqlglot", "duckdb", "react"],
